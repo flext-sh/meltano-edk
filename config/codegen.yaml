@@ -1,0 +1,4 @@
+Infra:
+  codegen:
+    repository:
+      fork_check: uv run --python 3.13 --frozen pytest
